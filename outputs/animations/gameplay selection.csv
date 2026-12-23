@@ -1,0 +1,6 @@
+Stage,Episode,Mean Score,Selected Score,Selected Seed,Selection Method
+Untrained,0,0.175,0,2047,Representative
+Early,1250,23.075,25,2047,Representative
+Intermediate,12500,31.875,34,2047,Representative
+Final,25000,25.5,26,2047,Representative
+Best,12500,31.875,61,2030,Peak Performance

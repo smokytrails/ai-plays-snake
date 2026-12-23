@@ -1,0 +1,5 @@
+policy,games,mean_score,median_score,highest_score,std_score,mean_reward,mean_steps
+Random,50,0.12,0.0,1,0.3249615361854384,-8.8,39.68
+Untrained,50,0.4,0.0,2,0.6000000000000001,1.2,171.26
+Selected,50,31.34,31.5,50,10.043127003080265,303.4,381.56
+Final,50,25.46,25.0,51,9.625403887629858,244.6,290.28

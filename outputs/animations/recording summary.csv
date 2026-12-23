@@ -1,0 +1,6 @@
+stage,checkpoint,episode,seed,score,steps,duration_seconds,file_size_mb,path,selection_method
+Untrained,untrained,0,2047,0,15,5.25,0.06,c:\Users\nrhar\OneDrive\Desktop\Projects\ai-plays-snake\outputs\animations\untrained gameplay.mp4,Representative
+Early,early,1250,2047,25,398,37.17,0.5,c:\Users\nrhar\OneDrive\Desktop\Projects\ai-plays-snake\outputs\animations\early gameplay.mp4,Representative
+Intermediate,episode_12500,12500,2047,34,431,39.92,0.55,c:\Users\nrhar\OneDrive\Desktop\Projects\ai-plays-snake\outputs\animations\intermediate gameplay.mp4,Representative
+Final,episode_25000,25000,2047,26,302,29.17,0.42,c:\Users\nrhar\OneDrive\Desktop\Projects\ai-plays-snake\outputs\animations\final gameplay.mp4,Representative
+Best,episode_12500,12500,2030,61,845,74.42,1.09,c:\Users\nrhar\OneDrive\Desktop\Projects\ai-plays-snake\outputs\animations\best gameplay.mp4,Peak Performance

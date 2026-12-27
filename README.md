@@ -4,7 +4,7 @@
 
 # AI Plays Snake
 
-### Teaching an artificial intelligence to play Snake through deep reinforcement learning
+### Teaching an Artificially Intelligent Agent to Play Snake through Deep Reinforcement Learning
 
 **Python · PyTorch · Deep Q-Learning · Pygame**
 
@@ -18,7 +18,7 @@
 
 ## Overview
 
-Can an artificial intelligence learn to navigate a game, collect food, avoid collisions, and improve its own decision-making without being explicitly taught how to play?
+Can an AI agent learn to navigate a grid, collect food, avoid collisions, and improve its own decision-making without being explicitly taught how to play?
 
 **AI Plays Snake** investigates this question by training a Deep Q-Network (DQN) to play a custom-built version of Snake using reinforcement learning. Instead of following a predefined strategy, the agent develops a policy through environmental interactions, rewards, exploration, and experience replay.
 

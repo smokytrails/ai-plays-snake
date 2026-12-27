@@ -24,6 +24,16 @@ Can an AI agent learn to navigate a grid, collect food, avoid collisions, and im
 
 The project covers the complete reinforcement learning workflow, from environment design and neural network implementation to training, checkpoint selection, reproducible evaluation, and arcade-style gameplay visualization.
 
+## Comparative Gameplay
+
+<div align="center">
+
+https://github.com/user-attachments/assets/f58948a8-98fe-40a4-9392-def62d22008a
+
+*Untrained, Early, Intermediate, and Final Gameplays Compared*
+
+</div>
+
 ## Results at a Glance
 
 | Metric | Result |
